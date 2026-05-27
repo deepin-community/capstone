@@ -1,3 +1,10 @@
+capstone (5.0.3-1deepin1) unstable; urgency=medium
+
+  * Fix CVE-2025-67873: heap buffer overflow in skipdata handling.
+  * Fix CVE-2025-68114: stack buffer underflow/overflow in SStream_concat.
+
+ -- deepin-ci-robot <packages@deepin.org>  Mon, 26 May 2026 22:57:00 +0800
+
 capstone (5.0.3-1) unstable; urgency=medium
 
   * Team upload.
