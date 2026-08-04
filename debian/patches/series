@@ -1,4 +1,3 @@
 Remove-magic-for-loading-shared-libraries.patch
 Enforce-order-on-wildcard-operations-for-reproducible-bui.patch
-CVE-2025-67873.patch
-CVE-2025-68114.patch
+Fix-spelling.patch
