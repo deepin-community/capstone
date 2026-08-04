@@ -1,7 +1,44 @@
 This file details the changelog of Capstone.
 
 --------------------------------
-Version 5.0.2: August 20th, 2024
+Version 5.0.7: February 4th, 2026
+
+## What's Changed
+* Backport for 5.0.7 by @scribam in https://github.com/capstone-engine/capstone/pull/2785
+* CVE v5 backports by @Rot127 in https://github.com/capstone-engine/capstone/pull/2835
+
+**Full Changelog**: https://github.com/capstone-engine/capstone/compare/5.0.6...5.0.7
+
+--------------------------------
+Version 5.0.6: March 23th, 2025
+
+## What's Changed
+* V5 - Fix sdist build and add CI job for testing it. by @Rot127 in https://github.com/capstone-engine/capstone/pull/2623
+* Build Tarball before DEB/RPM package. by @Rot127 in https://github.com/capstone-engine/capstone/pull/2626
+* Fix cmake error when build with capstone as submodule by @WerWolv in https://github.com/capstone-engine/capstone/pull/2619
+* [v5] Tms32c64x little endian  by @Rot127 in https://github.com/capstone-engine/capstone/pull/2649
+
+## New Contributors
+* @WerWolv made their first contribution in https://github.com/capstone-engine/capstone/pull/2619
+
+--------------------------------
+Version 5.0.5: January 16th, 2025
+
+## What's Changed
+* Fix code missing in v5.0.4
+
+--------------------------------
+Version 5.0.4: January 16th, 2025
+
+## What's Changed
+* [v5][SuperH] Fix missing setting detail->sh by @david942j in https://github.com/capstone-engine/capstone/pull/2465
+* tricore: fixes #2386 in v5 by @imbillow in https://github.com/capstone-engine/capstone/pull/2527
+* Creating a functional Debian Package for Capstone v5 by @AndrewQuijano in https://github.com/capstone-engine/capstone/pull/2569
+* Duplicate of #2590 for v5 Branch by @AndrewQuijano in https://github.com/capstone-engine/capstone/pull/2596
+* Update version to v5.0.4 by @kabeor in https://github.com/capstone-engine/capstone/pull/2604
+
+--------------------------------
+Version 5.0.3: August 20th, 2024
 
 ## What's Changed
 * [v5] Updates and fixes to the Python wheel builder workflow by @Rot127 in https://github.com/capstone-engine/capstone/pull/2440
